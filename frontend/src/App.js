@@ -7,7 +7,7 @@ function App() {
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    axios.get('http://localhost:3000/api/transactions')
+    axios.get('http://localhost:3001/api/transactions')
       .then(res => {
         setTransactions(res.data.data);
         setLoading(false);
@@ -24,8 +24,8 @@ function App() {
       
       {/* HEADER */}
       <div style={{ marginBottom: '2rem' }}>
-        <h1 style={{ fontSize: '24px', fontWeight: '600', margin: 0 }}>Payment Tracker IA</h1>
-        <p style={{ color: '#888', margin: '4px 0 0' }}>Dashboard transactions Stripe — Sandbox</p>
+        <h1 style={{ fontSize: '24px', fontWeight: '600', margin: 0 }}>PAYMENT  TRACKER IA</h1>
+        <p style={{ color: '#888', margin: '4px 0 0' }}>Dashboard transactions Stripe  Sandbox</p>
       </div>
 
       {/* METRIQUES */}
